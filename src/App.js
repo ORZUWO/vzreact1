@@ -158,13 +158,6 @@ and information about the virtual world.
   <p style={{color:"Dribbble"}}>Downers Grove, IL 60515</p>
 </div>
 
-<h1></h1>
-
-
-
-
-
-
 
 
 </div>
